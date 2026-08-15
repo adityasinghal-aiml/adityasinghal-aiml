@@ -31,4 +31,4 @@ Programming → DSA → Projects → AI/ML
 ### 🤝 Let's Connect
 
 - 💼 LinkedIn: [Aditya Singhal](https://www.linkedin.com/in/aditya-singhal-3193a62a0)
-- 🌐 Portfolio: Coming Soon
+- 🌐 Portfolio: [My Portfolio](https://adityasinghal-aiml.github.io/aditya-singhal-aiml.github.io/)
