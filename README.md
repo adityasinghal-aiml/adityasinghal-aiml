@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Aditya Singhal 👋
 
-<!--
-**adityasinghal-aiml/adityasinghal-aiml** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech CSE (AI & ML) Student | Programmer | Builder
 
-Here are some ideas to get you started:
+I'm a Computer Science & Engineering (AI & ML) student at RKGITM,
+currently building my foundation in programming and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Learning
+
+- C
+- Python
+- HTML
+- Data Structures & Algorithms
+- Fundamentals of AI & Machine Learning
+
+### 🛠️ What I'm Building
+
+I believe in learning by building. I'm working on small practical
+projects to turn programming concepts into real applications.
+
+### 🎯 My Goal
+
+To strengthen my programming fundamentals, build meaningful projects,
+explore AI/ML and grow into a skilled software/AI developer.
+
+### 📌 Current Focus
+
+Programming → DSA → Projects → AI/ML
+
+### 🤝 Let's Connect
+
+LinkedIn: [Your LinkedIn Profile]
+Portfolio: Coming Soon
