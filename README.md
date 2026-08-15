@@ -1,3 +1,4 @@
+
 # Hi, I'm Aditya Singhal 👋
 
 ### B.Tech CSE (AI & ML) Student | Programmer | Builder
@@ -29,5 +30,5 @@ Programming → DSA → Projects → AI/ML
 
 ### 🤝 Let's Connect
 
-LinkedIn: [Your LinkedIn Profile]
-Portfolio: Coming Soon
+- 💼 LinkedIn: [Aditya Singhal](https://www.linkedin.com/in/aditya-singhal-3193a62a0)
+- 🌐 Portfolio: Coming Soon
